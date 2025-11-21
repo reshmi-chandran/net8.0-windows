@@ -1,0 +1,37 @@
+2025-06-12 00:58:17,424 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 00:59:16,740 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 00:59:37,683 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 00:59:45,937 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 09:10:49,770 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 09:11:03,492 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:11:03.4901281Z
+2025-06-12 09:11:03,492 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:11:02.2930524Z
+2025-06-12 09:11:03,492 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1143.19 ms
+2025-06-12 09:11:16,461 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:11:16.4610250Z
+2025-06-12 09:11:16,461 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:11:15.2889490Z
+2025-06-12 09:11:16,461 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1152.92 ms
+2025-06-12 09:11:24,401 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:11:24.4014137Z
+2025-06-12 09:11:24,401 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:11:23.1986567Z
+2025-06-12 09:11:24,401 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1169.15 ms
+2025-06-12 09:11:37,444 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:11:37.4445962Z
+2025-06-12 09:11:37,444 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:11:36.2779097Z
+2025-06-12 09:11:37,444 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1152.16 ms
+2025-06-12 09:11:56,464 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:11:56.4646222Z
+2025-06-12 09:11:56,464 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:11:55.2967572Z
+2025-06-12 09:11:56,464 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1149.70 ms
+2025-06-12 09:13:02,110 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:13:02.1103651Z
+2025-06-12 09:13:02,110 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:13:00.9542443Z
+2025-06-12 09:13:02,110 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1152.16 ms
+2025-06-12 09:20:24,487 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 09:20:36,891 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:20:36.8902613Z
+2025-06-12 09:20:36,892 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:20:35.6658012Z
+2025-06-12 09:20:36,892 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1182.10 ms
+2025-06-12 09:24:40,473 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 09:25:10,946 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 09:26:54,886 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:26:54.8855716Z
+2025-06-12 09:26:54,886 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:26:53.7180712Z
+2025-06-12 09:26:54,887 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1143.35 ms
+2025-06-12 09:27:04,744 [1] INFO  Pi_Auto.Form1 - Application is starting...
+2025-06-12 09:27:29,534 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ hệ thống hiện tại: 2025-06-12T02:27:29.5326312Z
+2025-06-12 09:27:29,534 [1] INFO  Pi_Auto.Form1 - 🕒 Giờ từ NTP (pool.ntp.org): 2025-06-12T02:27:28.3664476Z
+2025-06-12 09:27:29,534 [1] INFO  Pi_Auto.Form1 - 📏 Lệch thời gian (drift): -1161.47 ms
+2025-06-12 09:40:55,972 [1] INFO  Pi_Auto.Form1 - Application is starting...
